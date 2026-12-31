@@ -34,7 +34,7 @@ class _MyHomePageState extends State<MyHomePage> {
   var box;
   var data = [];
 
-  var update_id = null;
+  var update_id;
   var update_title;
 
   TextEditingController? controller_title = TextEditingController();
